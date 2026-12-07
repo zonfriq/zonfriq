@@ -1,47 +1,69 @@
-<p align="center"><img src="docs/cover.svg" alt="Ilustración de dos manos en semitono sobre una terminal" width="880"></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png" alt="Manos en semitono frente a una ventana" width="100%">
+</p>
 
-<h1 align="center">Buenas, soy Zonfriq.</h1>
+<h1 align="center">Hola 👋, soy Zonfriq</h1>
 
-<p align="center"><b>Desarrollador de software en formación</b></p>
-<p align="center"><code>Diseño · Programo · Juego</code></p>
-<p align="center">Me gusta pasar de un boceto a algo que podás abrir, usar o jugar.</p>
+<h3 align="center">Desarrollo de software</h3>
 
-<h2 align="center">◈ &nbsp; Sobre mí</h2>
+<p align="center"><code>OLUS / JARVIS / GEA</code></p>
 
-<img align="right" src="docs/console.svg" alt="Ilustración de una computadora retro y un mando" width="32%">
+<h2 align="center">🚀 About Me</h2>
 
-Diseño interfaces y desarrollo proyectos web. También me gusta experimentar con automatización, robótica y videojuegos en Godot.
+<img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
-En **OLUS** trabajo con mi equipo en proyectos que conectan el software con el mundo físico. Por mi cuenta hago herramientas como **JARVIS**, un lanzador que organiza las apps de Windows con dos aplausos.
+Soy Zonfriq. Estudio desarrollo de software y hago proyectos web, herramientas y videojuegos.
 
-Me gusta que una interfaz se entienda sin manual y que el diseño tenga personalidad.
+- **[OLUS](https://github.com/zonfriq/OLUS):** sitio de nuestro equipo de software y robótica. [Web ↗](https://olus-software-robotics-olus1.vercel.app/)
+- **[JARVIS](https://github.com/zonfriq/JARVIS):** lanzador para Windows que abre mis apps con dos aplausos.
+- **[GEA](https://github.com/zonfriq/GEA):** gestor escolar en WordPress. [Demo ↗](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
 
 <br clear="right">
 
-<h2 align="center">◈ &nbsp; Conectá conmigo</h2>
+<h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-<a href="https://github.com/zonfriq"><img src="docs/github.svg" alt="GitHub" width="40"></a>
-&nbsp;
-<a href="https://www.youtube.com/@zonfriq"><img src="docs/youtube.svg" alt="YouTube" width="40"></a>
-&nbsp;
-
+  <a href="https://github.com/zonfriq"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Github-Dark.svg" height="45" alt="GitHub"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@zonfriq"><img src="docs/youtube-brand.svg" height="45" alt="YouTube"></a>
+  &nbsp;&nbsp;&nbsp;
+  
 </p>
 
-<h2 align="center">◈ &nbsp; Tecnologías</h2>
+<h2 align="center">💻 Tech Stack</h2>
 
-<p align="center"><img src="docs/stack.svg" alt="HTML, CSS, JavaScript, Python, PHP, WordPress, Godot, Arduino y Git" width="582"></p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Python-Dark.svg" width="43" height="43" alt="Python">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/MySQL-Dark.svg" width="43" height="43" alt="MySQL">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Git.svg" width="43" height="43" alt="Git">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Github-Dark.svg" width="43" height="43" alt="GitHub">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/VSCode-Dark.svg" width="43" height="43" alt="VS Code">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/HTML.svg" width="43" height="43" alt="HTML">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/CSS.svg" width="43" height="43" alt="CSS">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/JavaScript.svg" width="43" height="43" alt="JavaScript">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/PHP-Dark.svg" width="43" height="43" alt="PHP">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Wordpress.svg" width="43" height="43" alt="WordPress">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Linux-Dark.svg" width="43" height="43" alt="Linux">
+</p>
 
-<h2 align="center">◈ &nbsp; Proyectos destacados</h2>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="48" alt="Godot">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="48" alt="Arduino">
+</p>
 
-| | Proyecto | Qué vas a encontrar |
-| :--- | :--- | :--- |
-| `01` | **[OLUS](https://github.com/zonfriq/OLUS)** | Sitio de nuestro equipo de software y robótica. [Ver la web ↗](https://olus-software-robotics-olus1.vercel.app/) |
-| `02` | **[JARVIS](https://github.com/zonfriq/JARVIS)** | Abrí y ordená tu espacio de trabajo de Windows con dos aplausos, voz, un atajo o desde la bandeja. |
-| `03` | **[GEA](https://github.com/zonfriq/GEA)** | Tema de WordPress para gestión académica. [Ver el caso de estudio ↗](https://olus-software-robotics-olus1.vercel.app/gea.html) |
+<h2 align="center">📊 GitHub Stats</h2>
 
-<h2 align="center">◈ &nbsp; Actividad en GitHub</h2>
+<p align="center">
+  <img src="docs/public-streak.svg" height="150" alt="Estadísticas de contribuciones de Zonfriq">
+</p>
 
-<p align="center"><img src="docs/index.svg" alt="Software web · automatización · videojuegos" width="422"></p>
+<h2 align="center">📈 Activity Graph</h2>
 
-<p align="center"><a href="https://github.com/zonfriq?tab=repositories">Ver repositorios</a> &nbsp;·&nbsp; <a href="#js-contribution-activity-description">Ver gráfico de contribuciones ↓</a></p>
+<p align="center">
+  <img src="docs/public-activity.svg" alt="Gráfico de contribuciones de Zonfriq">
+</p>
+
+<p align="center"><sub>Datos públicos al 7 dic 2026 · <a href="https://github.com/zonfriq#js-contribution-activity-description">Actividad en vivo</a></sub></p>
+
+<p align="center"><sub><a href="https://github.com/midnightshady/midnightshady">Ilustraciones: perfil de midnightshady</a></sub></p>
