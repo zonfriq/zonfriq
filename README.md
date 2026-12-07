@@ -44,4 +44,4 @@ Me gusta que una interfaz se entienda sin manual y que el diseño tenga personal
 
 <p align="center"><img src="docs/index.svg" alt="Software web · automatización · videojuegos" width="422"></p>
 
-<p align="center"><a href="https://github.com/zonfriq?tab=repositories">Ver repositorios</a> &nbsp;·&nbsp; El gráfico de contribuciones de GitHub está más abajo.</p>
+<p align="center"><a href="https://github.com/zonfriq?tab=repositories">Ver repositorios</a> &nbsp;·&nbsp; <a href="#js-contribution-activity-description">Ver gráfico de contribuciones ↓</a></p>
