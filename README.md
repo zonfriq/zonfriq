@@ -18,9 +18,9 @@ También me gusta la electrónica. He simulado circuitos en Tinkercad y los he a
 
 <h2 align="center">📁 Proyectos</h2>
 
-- **[OLUS](https://github.com/zonfriq/OLUS):** el sitio que hicimos para mostrar el trabajo de nuestro equipo de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
+- **[OLUS](https://github.com/zonfriq/OLUS):** un sitio web que hice para presentar nuestro emprendimiento de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
-- **[GEA](https://github.com/zonfriq/GEA):** un gestor escolar que hicimos con WordPress. [Ver](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
+- **[GEA](https://github.com/zonfriq/GEA):** un gestor escolar que desarrollé en WordPress. [Ver](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
 
 <h2 align="center">🤝 Connect</h2>
 
