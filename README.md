@@ -6,25 +6,13 @@
 
 <h3 align="center">Desarrollo de software</h3>
 
-<p align="center"><code>OLUS / JARVIS / GEA</code></p>
-
 <h2 align="center">🚀 About Me</h2>
 
 <img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
-Estudio desarrollo de software. Hago proyectos web, herramientas para Windows y juegos en Godot. También trabajo con electrónica y redes.
+Estudio desarrollo de software. Hago páginas web, herramientas para Windows y juegos en Godot.
 
-**Arduino y robótica.** He trabajado en un colorímetro con sensor TCS3200 y pantalla LCD, y en MEOWCORE, un dispensador de comida para mascotas con servomotor y reloj.
-
-**Electrónica.** He simulado circuitos en Tinkercad y los he montado en protoboard. Algunas prácticas fueron la carga y descarga de capacitores y el uso de fotoceldas para detectar luz.
-
-**Redes LAN.** He montado redes Ethernet con switches y cableado RJ45. En Cisco Packet Tracer practico topologías, VLAN y direccionamiento IPv4. También documento cómo comprobar la conexión con ping y compartir archivos en red.
-
-**Proyectos en GitHub:**
-
-- **[OLUS](https://github.com/zonfriq/OLUS):** sitio de nuestro equipo de software y robótica. [Web ↗](https://olus-software-robotics-olus1.vercel.app/)
-- **[JARVIS](https://github.com/zonfriq/JARVIS):** lanzador para Windows que abre mis apps con dos aplausos.
-- **[GEA](https://github.com/zonfriq/GEA):** gestor escolar en WordPress. [Demo ↗](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
+También armo circuitos con Arduino, sensores y servos. Los he probado en Tinkercad y en protoboard. En redes, he armado LAN con switches y cable Ethernet, y hago prácticas en Packet Tracer.
 
 <br clear="right">
 
