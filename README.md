@@ -10,17 +10,17 @@
 
 <img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
-Actualmente estoy estudiando desarrollo de software. Hago páginas web, herramientas para Windows y juegos en Godot.
+Actualmente estoy estudiando desarrollo de software. Hago páginas web y herramientas para Windows. En mi tiempo libre, lo que más me gusta es diseñar y hacer juegos en Godot.
 
-También armo circuitos con Arduino, sensores y servos. He simulado circuitos en Tinkercad y también los he armado en protoboard. En redes, he armado LAN con switches y cable Ethernet, y hago prácticas en Packet Tracer.
+También me gusta la electrónica. He simulado circuitos en Tinkercad y los he armado en protoboard con Arduino, sensores y servos. En redes, he montado LAN con switches y cable Ethernet, y hago prácticas en Packet Tracer.
 
 <br clear="right">
 
 <h2 align="center">📁 Proyectos</h2>
 
-- **[OLUS](https://github.com/zonfriq/OLUS):** la web de mi equipo de software y robótica. [Ver la web ↗](https://olus-software-robotics-olus1.vercel.app/)
-- **[JARVIS](https://github.com/zonfriq/JARVIS):** un lanzador para Windows que abre mis apps con dos aplausos. [Ver cómo usarlo ↗](https://github.com/zonfriq/JARVIS#arranque-rápido)
-- **[GEA](https://github.com/zonfriq/GEA):** un gestor escolar hecho con WordPress. [Probar la demo ↗](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
+- **[OLUS](https://github.com/zonfriq/OLUS):** el sitio que hicimos para mostrar el trabajo de nuestro equipo de software y robótica. [Ver la web ↗](https://olus-software-robotics-olus1.vercel.app/)
+- **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos. [Ver cómo usarlo ↗](https://github.com/zonfriq/JARVIS#arranque-rápido)
+- **[GEA](https://github.com/zonfriq/GEA):** un gestor escolar que hicimos con WordPress. [Probar la demo ↗](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
 
 <h2 align="center">🤝 Connect</h2>
 
