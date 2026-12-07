@@ -4,7 +4,7 @@
 
 <h1 align="center">Hola 👋, soy Zonfriq</h1>
 
-<h3 align="center">Desarrollador de sistemas en formación</h3>
+<h3 align="center">Developer &amp; Designer</h3>
 
 <h2 align="center">🚀 About Me</h2>
 
