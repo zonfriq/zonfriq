@@ -22,6 +22,20 @@ También me gusta la electrónica. He simulado circuitos en Tinkercad y los he a
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
 - **[GEA](https://github.com/zonfriq/GEA):** un gestor escolar que desarrollé en WordPress. [Ver](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
 
+### Apps de escritorio
+
+- **[Snake](proyectos/snake/README.md):** el juego original en Python y Pygame, con su código y guía para correrlo.
+
+### Robótica y electrónica
+
+De mayor a menor complejidad, tomando en cuenta la mecánica, el control y la integración del montaje.
+
+1. **[ZUKI-E](proyectos/zuki-e/README.md):** maqueta de almacenamiento automático con elevador y paleta.
+2. **[BRUCE](proyectos/bruce/README.md):** pollo caminante de seis patas que detecta obstáculos.
+3. **[MEOWCORE](proyectos/meowcore/README.md):** dispensador de alimento con reloj y servomotor.
+4. **[Colorímetro](proyectos/colorimetro/README.md):** lector de color con TCS3200 y pantalla LCD.
+5. **[Araña mecánica](proyectos/arana/README.md):** montaje que se mueve por vibración, sin microcontrolador.
+
 <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
