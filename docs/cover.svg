@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" role="img" aria-labelledby="a"><title id="a">Dos manos en semitono se encuentran sobre una ventana de terminal</title>
+<defs>
+<pattern id="dot" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.95" fill="#111217"/></pattern><pattern id="fine" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1.1" cy="1.1" r=".62" fill="#ebecef"/></pattern>
+<linearGradient id="paper" x1="0" y1="0" x2=".75" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30313a"/><stop offset=".54" stop-color="#aaabb4"/><stop offset="1" stop-color="#f6f6f8"/></linearGradient>
+<linearGradient id="window" x2="0" y2="1"><stop stop-color="#17191e"/><stop offset="1" stop-color="#101115"/></linearGradient>
+<path id="left" d="M0 120 88 67Q113 54 143 61l90 29 42 11q18 5 30 15l56 47 31 49q3 7-3 10-7 5-14-1l-30-34-29-18 42 56q6 9-3 13-8 4-16-6l-39-41-24-16 21 45q2 8-6 10-9 2-13-7l-37-57-26-12-18-2q-10-4-20-14l-30-14Q106 148 80 158L0 204Z"/>
+<path id="right" d="M880 132 789 152l-49 22-57 2-59-14q-17-3-23 0l-74 16-52 28q-7 5-2 10 4 5 15 1l70-15 43-2-44 23-43 16q-8 4-4 10 3 7 13 4l55-14 37-21-31 35-20 36q-5 9 3 12 6 3 12-5l31-33 33-31-22 39-6 28q-2 8 6 10 7 1 10-7l18-29 39-36 53-5 42 10 92-20Z"/>
+</defs><rect width="880" height="352" rx="7" fill="#101115"/>
+<path d="M25 32h14m-7-7v14m808 270h14m-7-7v14" stroke="#484851"/>
+<rect x="305" y="72" width="268" height="173" fill="url(#window)" stroke="#dadbe0" stroke-width="2.5"/>
+<path d="M305 92h268" stroke="#bbbcc4"/><circle cx="318" cy="82" r="2" fill="#a8a9b1"/><circle cx="326" cy="82" r="2" fill="#a8a9b1"/><circle cx="334" cy="82" r="2" fill="#a8a9b1"/>
+<text x="351" y="85" fill="#e1e2e8" font-family="monospace" font-size="8" letter-spacing="1.2">zonfriq.exe</text>
+<text x="325" y="230" fill="#838590" font-family="monospace" font-size="9" letter-spacing="1.25">&gt; BUILD / DESIGN / PLAY_</text>
+<use href="#left" fill="url(#paper)"/><use href="#left" fill="url(#dot)" opacity=".77"/><use href="#right" fill="url(#paper)"/><use href="#right" fill="url(#dot)" opacity=".78"/>
+<g fill="none" stroke="url(#fine)" stroke-width="3.5"><path d="M0 151q100-70 151-69 50 6 102 34 35 4 88 59m-86-28 60 31 29 41m-56-54 40 25 25 33m-155-92q24 29 54 24m628-4-134 44-75 1-46-18-84 17-42 19m185-20-41 21-37 45m43-43-25 38-15 30m-11-74-39 23-41 9"/></g>
+<g fill="#9799a3"><circle cx="428" cy="189" r="2"/><circle cx="453" cy="168" r="1"/><circle cx="446" cy="197" r="1"/><path d="M431 164h8m-4-4v8" stroke="#d5d6dc"/></g>
+<text x="30" y="325" font-family="monospace" font-size="10" letter-spacing="2.5" fill="#868895">ZONFRIQ / PERSONAL INDEX</text><text x="793" y="325" font-family="monospace" font-size="10" letter-spacing="2" fill="#868895">FIG. 01</text></svg>
