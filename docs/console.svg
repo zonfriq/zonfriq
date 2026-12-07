@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="245" viewBox="0 0 300 245" role="img" aria-labelledby="t"><title id="t">Computadora retro en píxeles con una terminal y un mando</title>
+<defs><pattern id="p" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#111116"/></pattern><pattern id="s" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h4" stroke="#8a8a93" stroke-width="1"/></pattern></defs>
+<path d="M42 161V48l20-24h139l29 23v108l-17 19H61z" fill="#d2d3d8" stroke="#17171d" stroke-width="5"/><path d="M201 26l28 21v109l-17 17h-23l10-21 1-87z" fill="#72737c"/>
+<path d="M50 146V55l18-18h121l14 15v92l-13 14H63z" fill="#555761"/><path d="M61 138V59l12-12h110l10 10v83l-9 9H74z" fill="#19191f"/><path d="M67 59h119v83H67z" fill="url(#s)" opacity=".36"/>
+<path d="m83 79 13 8-13 8m20 1h20m-40 16 13 8-13 8m20 1h11" stroke="#dedee3" stroke-width="3" fill="none" shape-rendering="crispEdges"/><path d="M209 58v46m6-40v44m6-40v41" stroke="#41424a" stroke-width="2"/>
+<path d="M109 176h53v14h17v11H92v-11h17zM59 193h142l32 27-5 13H38l-3-12z" stroke="#202128" stroke-width="4" fill="#a5a6af"/><path d="M45 221h174M68 206h115m-108 6h120" stroke="#4c4d54" stroke-width="3" stroke-dasharray="6 3"/>
+<path d="M30 175h238v62H30z" fill="url(#p)" opacity=".34"/><path d="M215 188h28l11 7 10 14 1 13-9 5-9-6-7-7h-22l-11 11-11 2-5-8 3-13 11-15z" fill="#dedee3" stroke="#23242b" stroke-width="3"/>
+<path d="M211 199v12m-6-6h12m28-4h1m5 6h1" stroke="#303138" stroke-width="4" shape-rendering="crispEdges"/>
+<path d="M25 46V27h19m209 135h17v-16" stroke="#74747e" fill="none"/></svg>
