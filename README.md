@@ -81,15 +81,6 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 
 <p align="center"><sub>Diseño de referencia: <a href="https://github.com/Andrew-Velox/Andrew-Velox">Andrew-Velox</a> · Sprites de <a href="https://github.com/journey-ad/Moe-Counter">Moe-Counter</a></sub></p>
 
-<details>
-<summary><img src="docs/profile-icons/line-activity.svg" width="17" height="17" alt=""> Gráfico de actividad</summary>
-
-<p align="center">
-  <img src="docs/public-activity.svg" alt="Contribuciones por semana">
-</p>
-
-</details>
-
 <p align="center"><sub><a href="https://github.com/zonfriq#js-contribution-activity-description">Actividad en GitHub</a></sub></p>
 
 <p align="center"><sub><a href="https://github.com/midnightshady/midnightshady">Ilustraciones: perfil de midnightshady</a></sub></p>
