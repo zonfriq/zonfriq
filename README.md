@@ -10,9 +10,9 @@
 
 <img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
-Actualmente estoy estudiando desarrollo de software. Hago páginas web y herramientas para Windows. En mi tiempo libre me gusta diseñar y practicar haciendo juegos en motores como Godot y Unity.
+Estudio desarrollo de software. Hago páginas web y herramientas para Windows. En mi tiempo libre me gusta diseñar y practicar haciendo juegos en Godot y Unity.
 
-También me gusta la electrónica. He simulado circuitos en Tinkercad y los he armado en protoboard con Arduino, sensores y servos. En redes, he montado LAN con switches y cable Ethernet, y hago prácticas en Packet Tracer.
+También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en protoboard con Arduino, sensores y servos. He armado redes LAN con switches y cables Ethernet, y practico con Packet Tracer.
 
 <br clear="right">
 
@@ -24,11 +24,9 @@ También me gusta la electrónica. He simulado circuitos en Tinkercad y los he a
 
 ### Apps de escritorio
 
-- **[Snake](proyectos/snake/README.md):** el juego original en Python y Pygame, con su código y guía para correrlo.
+- **[Snake](proyectos/snake/README.md):** mi versión de Snake para escritorio, hecha con Python y Pygame.
 
 ### Robótica y electrónica
-
-De mayor a menor complejidad, tomando en cuenta la mecánica, el control y la integración del montaje.
 
 1. **[BRUCE](proyectos/bruce/README.md):** robot que detecta obstáculos.
 2. **[MEOWCORE](proyectos/meowcore/README.md):** dispensador de alimento con reloj y servomotor.
