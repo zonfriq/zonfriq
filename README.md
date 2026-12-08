@@ -68,10 +68,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 <h2 align="center"><img src="docs/profile-icons/line-stats.svg" width="20" height="20" alt=""> GitHub Stats</h2>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="docs/zonfriq-stats-mobile.svg">
-    <img src="docs/zonfriq-stats.svg" width="850" alt="Zonfriq: 60 contribuciones en 2026, 4 repositorios públicos, 3 estrellas, racha de 1 día y máxima de 2 días. Datos al 7 de diciembre de 2026.">
-  </picture>
+  <img src="docs/zonfriq-stats-reference.svg" width="690" alt="Estadísticas de Zonfriq: 61 contribuciones, 3 estrellas y 4 repositorios públicos. Racha actual de 1 día y mejor racha de 2 días. Datos al 7 de diciembre de 2026.">
 </p>
 
 <details>
