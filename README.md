@@ -30,10 +30,10 @@ También me gusta la electrónica. He simulado circuitos en Tinkercad y los he a
 
 De mayor a menor complejidad, tomando en cuenta la mecánica, el control y la integración del montaje.
 
-1. **[BRUCE](proyectos/bruce/README.md):** pollo caminante de seis patas que detecta obstáculos.
+1. **[BRUCE](proyectos/bruce/README.md):** robot que detecta obstáculos.
 2. **[MEOWCORE](proyectos/meowcore/README.md):** dispensador de alimento con reloj y servomotor.
 3. **[Colorímetro](proyectos/colorimetro/README.md):** lector de color con TCS3200 y pantalla LCD.
-4. **[Araña mecánica](proyectos/arana/README.md):** montaje que se mueve por vibración, sin microcontrolador.
+4. **[Venoso](proyectos/arana/README.md):** robot que se mueve por vibración.
 
 <h2 align="center">🤝 Connect</h2>
 

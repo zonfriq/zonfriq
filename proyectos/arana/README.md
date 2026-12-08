@@ -1,10 +1,10 @@
-![Araña mecánica: Robot vibratorio de seis patas](banner.webp)
+![Venoso: robot que se mueve por vibración](banner.webp)
 
-# Araña mecánica
+# Venoso
 
 [Documentación técnica (PDF)](documentacion.pdf)
 
-Robot vibratorio sin microcontrolador.
+Robot que se mueve por vibración.
 
 **Estado:** Montaje físico construido en equipo; no usa microcontrolador ni firmware.
 

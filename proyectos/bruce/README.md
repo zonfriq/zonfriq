@@ -1,16 +1,16 @@
-![BRUCE: Caminante de seis patas](banner.webp)
+![BRUCE: robot que detecta obstáculos](banner.webp)
 
 # BRUCE
 
 [Documentación técnica (PDF)](documentacion.pdf)
 
-Caminante de seis patas.
+Robot que detecta obstáculos.
 
 **Estado:** Prototipo físico colaborativo; se probó el movimiento de motores, no una marcha autónoma estable.
 
 ## Qué hicimos
 
-Robot con forma de pollo de Minecraft. Utiliza dos motores de corriente continua, un puente H L298N, un sensor ultrasónico HC-SR04 y un servo que gira el sensor.
+Tiene seis patas y forma de pollo de Minecraft. Utiliza dos motores de corriente continua, un puente H L298N, un sensor ultrasónico HC-SR04 y un servo que gira el sensor.
 
 ## Cómo funciona
 
@@ -34,4 +34,4 @@ Probá la lectura de distancia con el robot sin contacto con el suelo. En esta v
 
 ## Créditos
 
-Montaje en equipo. El firmware publicado es el que se compartió durante las pruebas, no un firmware final certificado.
+Montaje en equipo. El firmware publicado es el que se compartió durante las pruebas, no la versión final.
