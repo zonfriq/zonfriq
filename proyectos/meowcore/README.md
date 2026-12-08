@@ -1,6 +1,8 @@
-![MEOWCORE: Dispensador de alimento para mascotas](banner.svg)
+![MEOWCORE: Dispensador de alimento para mascotas](banner.webp)
 
 # MEOWCORE
+
+[Documentación técnica (PDF)](documentacion.pdf)
 
 Dispensador de alimento para mascotas.
 
@@ -32,4 +34,4 @@ Probá el ciclo en vacío y verificá el cierre. El botón está configurado com
 
 ## Créditos
 
-Trabajo de colaboración escolar. El [dispensador de SalvaTronic12](https://github.com/SalvaTronic12/Dispensador-de-comida-automatica-) se consultó como referencia. Aquí se incluye el sketch de prueba adaptado para el servo continuo, no el archivo del tutorial.
+Montaje en equipo. El [dispensador de SalvaTronic12](https://github.com/SalvaTronic12/Dispensador-de-comida-automatica-) se consultó como referencia. Aquí se incluye el sketch de prueba adaptado para el servo continuo, no el archivo del tutorial.

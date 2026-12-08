@@ -1,6 +1,8 @@
-![Araña mecánica: Robot vibratorio de seis patas](banner.svg)
+![Araña mecánica: Robot vibratorio de seis patas](banner.webp)
 
 # Araña mecánica
+
+[Documentación técnica (PDF)](documentacion.pdf)
 
 Robot vibratorio sin microcontrolador.
 

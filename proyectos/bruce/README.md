@@ -1,6 +1,8 @@
-![BRUCE: Caminante de seis patas](banner.svg)
+![BRUCE: Caminante de seis patas](banner.webp)
 
 # BRUCE
+
+[Documentación técnica (PDF)](documentacion.pdf)
 
 Caminante de seis patas.
 
@@ -32,4 +34,4 @@ Probá la lectura de distancia con el robot sin contacto con el suelo. En esta v
 
 ## Créditos
 
-Trabajo de colaboración escolar. El firmware publicado es el que se compartió durante las pruebas, no un firmware final certificado.
+Montaje en equipo. El firmware publicado es el que se compartió durante las pruebas, no un firmware final certificado.

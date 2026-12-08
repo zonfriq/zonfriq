@@ -1,6 +1,8 @@
-![Colorímetro: Clasificador de color con TCS3200](banner.svg)
+![Colorímetro: Clasificador de color con TCS3200](banner.webp)
 
 # Colorímetro
+
+[Documentación técnica (PDF)](documentacion.pdf)
 
 Clasificador de color con TCS3200.
 
@@ -32,4 +34,4 @@ Medí muestras bajo la misma luz y distancia. Compará los valores del monitor s
 
 ## Créditos
 
-Código transcrito de la práctica de color, sin datos de la portada del informe.
+Código transcrito de la práctica de color.

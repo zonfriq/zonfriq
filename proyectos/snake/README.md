@@ -1,6 +1,8 @@
-![Snake: cuadrícula, serpiente y comida](banner.svg)
+![Snake: cuadrícula, serpiente y comida](banner.webp)
 
 # Snake
+
+[Documentación técnica (PDF)](documentacion.pdf)
 
 Versión de escritorio en **Python y Pygame**. Tablero verde, serpiente azul con movimiento interpolado, sonido, puntaje y récord. Este es el código del juego de escritorio, no una versión web.
 
