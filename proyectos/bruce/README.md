@@ -2,34 +2,18 @@
 
 # BRUCE
 
-[Documentación técnica (PDF)](documentacion.pdf)
-
 Robot que detecta obstáculos.
-
-**Estado:** Prototipo físico colaborativo; se probó el movimiento de motores, no una marcha autónoma estable.
 
 ## Qué hicimos
 
-Tiene seis patas y forma de pollo de Minecraft. Utiliza dos motores de corriente continua, un puente H L298N, un sensor ultrasónico HC-SR04 y un servo que gira el sensor.
+Un robot de seis patas con forma de pollo de Minecraft. Tiene dos motores de corriente continua y un sensor ultrasónico que gira para medir a ambos lados.
 
 ## Cómo funciona
 
-El código mide al frente. Si encuentra un obstáculo, intenta retroceder, compara las distancias de izquierda y derecha y escoge el giro. El sketch es una versión de desarrollo: el sentido de los motores no resuelve por sí solo la sincronización de las bielas.
+Cuando detecta un obstáculo al frente, compara el espacio a la izquierda y a la derecha antes de intentar girar. Probamos los motores y el sensor; no se confirmó una marcha autónoma estable.
 
-## Conexiones del sketch
+## Documentación
 
-| Componente | Pin o interfaz |
-| :-- | :-- |
-| Servo / TRIG / ECHO | D3 / D9 / D10 |
-| L298N ENA / ENB | D5 / D6 |
-| L298N IN1 / IN2 / IN3 / IN4 | D7 / D8 / D11 / D12 |
+[Ver la ficha técnica en PDF](documentacion.pdf)
 
-## Código
-
-[Ver el sketch de Arduino](firmware/bruce_prueba/bruce_prueba.ino). Para abrirlo en Arduino IDE, conservá la carpeta `bruce_prueba` con su archivo del mismo nombre y seleccioná la placa del montaje. Dependencias: Servo.
-
-## Qué comprobar
-
-Probá la lectura de distancia con el robot sin contacto con el suelo. En esta versión, si no llega eco, el programa devuelve 400 cm; no usar ese valor como garantía de camino libre.
-
-<!-- Créditos del montaje: Montaje en equipo. El firmware publicado es el que se compartió durante las pruebas, no la versión final. -->
+<!-- Créditos del montaje: Montaje en equipo. -->

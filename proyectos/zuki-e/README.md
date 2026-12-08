@@ -22,14 +22,9 @@ El sketch de banco recorre una secuencia de ocho medios pasos, lee los dos final
 | Servo de prueba | D3 |
 | ULN2003 IN1–IN4 | D8–D11 |
 
-## Código
-
-[Ver el sketch de Arduino](firmware/zuki_banco/zuki_banco.ino). Para abrirlo en Arduino IDE, conservá la carpeta `zuki_banco` con su archivo del mismo nombre y seleccioná la placa del montaje. Dependencias: Servo.
 
 ## Qué comprobar
 
 Abrí el monitor serie a 9600 baudios y verificá los finales de carrera sin conectar la carga. Este sketch mueve el motor en un solo sentido y no es un controlador de un elevador operativo.
 
-## Créditos
-
-Trabajo en equipo en OLUS Robotics. La publicación corresponde a las pruebas del montaje, no a la versión comercial.
+<!-- Trabajo en equipo en OLUS Robotics. -->

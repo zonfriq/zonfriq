@@ -2,34 +2,18 @@
 
 # COLORÍMETRO
 
-[Documentación técnica (PDF)](documentacion.pdf)
-
-Clasificador de color con TCS3200.
-
-**Estado:** Montaje de electrónica probado en protoboard. Los umbrales son de calibración para ese entorno.
-
-## Qué hicimos
-
-Arduino Uno, sensor TCS3200/TCS230 y LCD 16×2 por I²C. Cambia el filtro del sensor, mide la duración de los pulsos y muestra los tres canales y el nombre de un color.
+Lector de color con TCS3200 y pantalla LCD.
 
 ## Cómo funciona
 
-El sketch selecciona rojo, verde y azul con S2/S3. Convierte los pulsos a valores de 0 a 255 y usa condiciones para reconocer blanco, negro, amarillo, rojo, verde y azul. La salida no es una medición de color calibrada para cualquier iluminación.
+El sensor mide por separado los canales rojo, verde y azul. La pantalla muestra los valores y el nombre del color que reconoce el montaje.
 
-## Conexiones del sketch
+## Qué se probó
 
-| Componente | Pin o interfaz |
-| :-- | :-- |
-| TCS3200 S0–S3 | D4–D7 |
-| TCS3200 OUT | D8 |
-| LCD I²C en Arduino Uno | SDA A4, SCL A5; dirección 0x27 |
+Se armó en protoboard con un Arduino Uno. La lectura depende de la luz, la distancia y la calibración de cada sensor.
 
-## Código
+## Documentación
 
-[Ver el sketch de Arduino](firmware/colorimetro/colorimetro.ino). Para abrirlo en Arduino IDE, conservá la carpeta `colorimetro` con su archivo del mismo nombre y seleccioná la placa del montaje. Dependencias: Wire y LiquidCrystal_I2C.
-
-## Qué comprobar
-
-Medí muestras bajo la misma luz y distancia. Compará los valores del monitor serie a 9600 baudios y ajustá los rangos para tu sensor. Si el bus LCD usa otra dirección, cambiala en el constructor.
+[Ver la ficha técnica en PDF](documentacion.pdf)
 
 <!-- Créditos del montaje: Código transcrito de la práctica de color. -->
