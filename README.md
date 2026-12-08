@@ -65,12 +65,12 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 <h2 align="center"><img src="docs/profile-icons/line-folder.svg" width="20" height="20" alt=""> Proyectos</h2>
 
 <p align="center">
-  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz-limpio.gif" width="32%" alt="OLUS: destello sobre el logo del sitio"></a><a href="https://github.com/zonfriq/SNAKE"><img src="docs/proyectos/snake-loop-limpio.gif" width="32%" alt="SNAKE: serpiente animada sobre el tablero"></a><a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco-limpio.gif" width="32%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
+  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz-degradado.gif" width="32%" alt="OLUS: destello sobre el logo del sitio"></a><a href="https://github.com/zonfriq/SNAKE"><img src="docs/proyectos/snake-loop-degradado.gif" width="32%" alt="SNAKE: serpiente animada sobre el tablero"></a><a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco-degradado.gif" width="32%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
 </p>
 
 ### Web y automatización
 
-<img align="right" width="19%" src="docs/proyectos/terminal.svg" alt="">
+<img align="right" width="19%" src="docs/proyectos/device-laptop.svg" alt="">
 
 - **[OLUS](https://github.com/zonfriq/OLUS):** un sitio web que hice para presentar nuestro emprendimiento de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
@@ -80,7 +80,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 ### Apps de escritorio
 
-<img align="right" width="19%" src="docs/proyectos/mando.svg" alt="">
+<img align="right" width="19%" src="docs/proyectos/device-gamepad-2.svg" alt="">
 
 - **[SNAKE](https://github.com/zonfriq/SNAKE#readme):** mi versión de SNAKE para escritorio, hecha con Python y Pygame.
 - **[COMPRESOR DE VIDEO](https://github.com/zonfriq/COMPRESOR-DE-VIDEO#readme):** reduce el tamaño de videos con FFmpeg sin subirlos a internet.
@@ -90,7 +90,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 ### Robótica y electrónica
 
-<img align="right" width="19%" src="docs/proyectos/sensor.svg" alt="">
+<img align="right" width="19%" src="docs/proyectos/sensor-hc-sr04.png" alt="">
 
 1. **[BRUCE](https://github.com/zonfriq/BRUCE#readme):** robot que detecta obstáculos.
 2. **[MEOWCORE](https://github.com/zonfriq/MEOWCORE#readme):** dispensador de alimento con reloj y servomotor.
@@ -99,4 +99,4 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 <br clear="right">
 
-<!-- Créditos de los recursos: https://github.com/Andrew-Velox/Andrew-Velox · https://github.com/journey-ad/Moe-Counter · https://github.com/midnightshady/midnightshady -->
+<!-- Créditos de los recursos: docs/proyectos/CREDITOS.md · https://github.com/Andrew-Velox/Andrew-Velox · https://github.com/journey-ad/Moe-Counter · https://github.com/midnightshady/midnightshady -->

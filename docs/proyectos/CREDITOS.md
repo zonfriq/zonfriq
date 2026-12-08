@@ -1,0 +1,4 @@
+# Créditos de los íconos
+
+- Computadora y control: `device-laptop` y `device-gamepad-2`, de [Tabler Icons](https://github.com/tabler/tabler-icons), bajo la [licencia MIT](TABLER.txt). Adaptados a blanco y negro con un segundo trazo para que se vean en temas claros y oscuros.
+- Sensor HC-SR04: [gráfico de la biblioteca de Fritzing](https://github.com/fritzing/fritzing-parts/blob/develop/svg/core/icon/hc-sr04_bf8299a_002.svg), pieza de Richard Bruneau. La versión en escala de grises se publica bajo [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
