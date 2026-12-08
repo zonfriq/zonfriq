@@ -65,7 +65,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 <h2 align="center"><img src="docs/profile-icons/line-folder.svg" width="20" height="20" alt=""> Proyectos</h2>
 
 <p align="center">
-  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz-degradado.gif" width="32%" alt="OLUS: destello sobre el logo del sitio"></a><a href="https://github.com/zonfriq/JARVIS"><img src="docs/proyectos/jarvis-original-bn.gif" width="32%" alt="JARVIS: animación original de Tenor en blanco y negro"></a><a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco-degradado.gif" width="32%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
+  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz-degradado.gif" width="32%" alt="OLUS: destello sobre el logo del sitio"></a><a href="https://github.com/zonfriq/JARVIS"><img src="docs/proyectos/jarvis-original-titulo.gif" width="32%" alt="JARVIS: animación original de Tenor en blanco y negro"></a><a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco-degradado.gif" width="32%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
 </p>
 
 ### Web y automatización
