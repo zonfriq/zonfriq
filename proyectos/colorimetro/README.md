@@ -1,6 +1,6 @@
-![Colorímetro: Clasificador de color con TCS3200](banner.webp)
+![COLORÍMETRO: Clasificador de color con TCS3200](banner.webp)
 
-# Colorímetro
+# COLORÍMETRO
 
 [Documentación técnica (PDF)](documentacion.pdf)
 
@@ -32,6 +32,4 @@ El sketch selecciona rojo, verde y azul con S2/S3. Convierte los pulsos a valore
 
 Medí muestras bajo la misma luz y distancia. Compará los valores del monitor serie a 9600 baudios y ajustá los rangos para tu sensor. Si el bus LCD usa otra dirección, cambiala en el constructor.
 
-## Créditos
-
-Código transcrito de la práctica de color.
+<!-- Créditos del montaje: Código transcrito de la práctica de color. -->

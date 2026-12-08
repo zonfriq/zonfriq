@@ -1,6 +1,6 @@
-![Snake: cuadrícula, serpiente y comida](banner.webp)
+![SNAKE: cuadrícula, serpiente y comida](banner.webp)
 
-# Snake
+# SNAKE
 
 [Documentación técnica (PDF)](documentacion.pdf)
 

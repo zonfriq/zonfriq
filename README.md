@@ -24,14 +24,14 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 
 ### Apps de escritorio
 
-- **[Snake](proyectos/snake/README.md):** mi versión de Snake para escritorio, hecha con Python y Pygame.
+- **[SNAKE](proyectos/snake/README.md):** mi versión de SNAKE para escritorio, hecha con Python y Pygame.
 
 ### Robótica y electrónica
 
 1. **[BRUCE](proyectos/bruce/README.md):** robot que detecta obstáculos.
 2. **[MEOWCORE](proyectos/meowcore/README.md):** dispensador de alimento con reloj y servomotor.
-3. **[Colorímetro](proyectos/colorimetro/README.md):** lector de color con TCS3200 y pantalla LCD.
-4. **[Venoso](proyectos/arana/README.md):** robot que se mueve por vibración.
+3. **[COLORÍMETRO](proyectos/colorimetro/README.md):** lector de color con TCS3200 y pantalla LCD.
+4. **[VENOSO](proyectos/arana/README.md):** robot que se mueve por vibración.
 
 <h2 align="center"><img src="docs/profile-icons/line-connect.svg" width="20" height="20" alt=""> Connect</h2>
 

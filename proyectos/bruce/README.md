@@ -32,6 +32,4 @@ El código mide al frente. Si encuentra un obstáculo, intenta retroceder, compa
 
 Probá la lectura de distancia con el robot sin contacto con el suelo. En esta versión, si no llega eco, el programa devuelve 400 cm; no usar ese valor como garantía de camino libre.
 
-## Créditos
-
-Montaje en equipo. El firmware publicado es el que se compartió durante las pruebas, no la versión final.
+<!-- Créditos del montaje: Montaje en equipo. El firmware publicado es el que se compartió durante las pruebas, no la versión final. -->

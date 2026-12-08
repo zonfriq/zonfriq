@@ -1,6 +1,6 @@
-![Venoso: robot que se mueve por vibración](banner.webp)
+![VENOSO: robot que se mueve por vibración](banner.webp)
 
-# Venoso
+# VENOSO
 
 [Documentación técnica (PDF)](documentacion.pdf)
 
@@ -27,6 +27,4 @@ Batería ── interruptor ── motor DC con masa excéntrica
 
 Verificá que la masa esté bien sujeta antes de encender. Para probar, usá una superficie plana y compará cómo cambia el desplazamiento según la posición de las patas.
 
-## Créditos
-
-Montaje de equipo basado en esta [referencia de construcción](https://www.youtube.com/watch?v=dETYUOtWlhI).
+<!-- Créditos del montaje: Montaje de equipo basado en esta [referencia de construcción](https://www.youtube.com/watch?v=dETYUOtWlhI). -->

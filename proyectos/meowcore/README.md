@@ -32,6 +32,4 @@ El DS3231 muestra la hora. El intervalo de la prueba se mide con millis(); al ve
 
 Probá el ciclo en vacío y verificá el cierre. El botón está configurado como INPUT activo en HIGH, así que necesita el montaje que le proporcione un nivel estable. El intervalo es de demostración, no un horario de alimentación real.
 
-## Créditos
-
-Montaje en equipo. El [dispensador de SalvaTronic12](https://github.com/SalvaTronic12/Dispensador-de-comida-automatica-) se consultó como referencia. Aquí se incluye el sketch de prueba adaptado para el servo continuo, no el archivo del tutorial.
+<!-- Créditos del montaje: Montaje en equipo. El [dispensador de SalvaTronic12](https://github.com/SalvaTronic12/Dispensador-de-comida-automatica-) se consultó como referencia. Aquí se incluye el sketch de prueba adaptado para el servo continuo, no el archivo del tutorial. -->
