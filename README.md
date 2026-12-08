@@ -72,9 +72,9 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 <p align="center">
   <img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/0.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/1.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/6.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/8.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/7.gif" width="77" alt="">
   <br>
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=zonfriq&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true" width="450" alt="Estadísticas de GitHub de Zonfriq">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=zonfriq&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true&amp;title_color=FFFFFF&amp;icon_color=FFFFFF&amp;ring_color=FFFFFF" width="450" alt="Estadísticas de GitHub de Zonfriq">
   <br>
-  <img src="https://streak-stats.demolab.com/?user=zonfriq&amp;theme=midnight-purple&amp;hide_border=true" width="450" alt="Rachas de contribuciones de Zonfriq">
+  <img src="https://streak-stats.demolab.com/?user=zonfriq&amp;theme=midnight-purple&amp;hide_border=true&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF" width="450" alt="Rachas de contribuciones de Zonfriq">
 </p>
 
 <br clear="both">
