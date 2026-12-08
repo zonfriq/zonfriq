@@ -10,9 +10,9 @@
 
 <img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
-Estudio desarrollo de software. Hago páginas web y herramientas para Windows. En mi tiempo libre me gusta diseñar y practicar haciendo juegos en Godot y Unity.
+Actualmente estudio desarrollo de software. Hago páginas web y herramientas para Windows. En mi tiempo libre me gusta diseñar y practicar haciendo juegos en Godot y Unity.
 
-También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en protoboard con Arduino, sensores y servos. He armado redes LAN con switches y cables Ethernet, y practico con Packet Tracer.
+He trabajado con bases de datos relacionales y no relaciones con SQL. También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en protoboard con Arduino, sensores y servos. He armado redes LAN con switches y cables Ethernet, los practico y simulo con el programa Packet Tracer.
 
 <br clear="right">
 
