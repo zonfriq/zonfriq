@@ -22,4 +22,8 @@ Se comprobó la lectura del sensor y la salida en el LCD. La luz ambiente, el br
 
 [Ver la ficha técnica en PDF](documentacion.pdf)
 
+## Sketch de Arduino
+
+[Ver `colorimetro.ino`](colorimetro.ino). Código recuperado del informe original de la práctica.
+
 <!-- Créditos del montaje: Código transcrito de la práctica de color. -->
