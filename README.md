@@ -22,8 +22,6 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
   <a href="https://github.com/zonfriq"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Github-Dark.svg" height="45" alt="GitHub"></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.youtube.com/@zonfriq"><img src="docs/youtube-brand.svg" height="45" alt="YouTube"></a>
-  &nbsp;&nbsp;&nbsp;
-  
 </p>
 
 <h2 align="center"><img src="docs/profile-icons/line-code.svg" width="20" height="20" alt=""> Tech Stack</h2>
@@ -72,7 +70,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 <img align="right" width="19%" src="docs/proyectos/device-laptop.svg" alt="">
 
-- **[OLUS](https://github.com/zonfriq/OLUS):** un sitio web que hice para presentar nuestro emprendimiento de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
+- **[OLUS](https://github.com/zonfriq/OLUS):** sitio web de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
 - **[GEA](https://github.com/zonfriq/GEA):** un panel de gestión académica que desarrollé con WordPress. [Ver](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
 
