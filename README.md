@@ -18,6 +18,14 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 <h2 align="center"><img src="docs/profile-icons/line-folder.svg" width="20" height="20" alt=""> Proyectos</h2>
 
+<p align="center">
+  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz.gif" width="31%" alt="OLUS: destello sobre el logo del sitio"></a>
+  <a href="https://github.com/zonfriq/SNAKE"><img src="docs/proyectos/snake-loop.gif" width="31%" alt="SNAKE: serpiente animada sobre el tablero"></a>
+  <a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco.gif" width="31%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
+</p>
+
+### Web y automatización
+
 - **[OLUS](https://github.com/zonfriq/OLUS):** un sitio web que hice para presentar nuestro emprendimiento de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
 - **[GEA](https://github.com/zonfriq/GEA):** un panel de gestión académica que desarrollé con WordPress. [Ver](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
