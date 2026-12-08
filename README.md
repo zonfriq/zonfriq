@@ -26,6 +26,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 - **[SNAKE](https://github.com/zonfriq/SNAKE#readme):** mi versión de SNAKE para escritorio, hecha con Python y Pygame.
 - **[COMPRESOR DE VIDEO](https://github.com/zonfriq/COMPRESOR-DE-VIDEO#readme):** reduce el tamaño de videos con FFmpeg sin subirlos a internet.
+- **[LIMPIADOR DE METADATOS](https://github.com/zonfriq/LIMPIADOR-DE-METADATOS#readme):** quita metadatos de audio, video, imágenes y PDF sin subir los archivos.
 
 ### Robótica y electrónica
 
