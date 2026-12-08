@@ -25,6 +25,6 @@ En banco se revisaron las lecturas del sensor, el giro de los motores y el recor
 
 ## Sketch de Arduino
 
-[Ver `bruce.ino`](bruce.ino). Versión de prueba en banco; no es el control final de la maqueta.
+[bruce.ino](bruce.ino)
 
 <!-- Créditos del montaje: Montaje en equipo. -->

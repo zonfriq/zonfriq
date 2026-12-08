@@ -24,6 +24,6 @@ La aleta se ajustó para que volviera a su sitio sin rozar los bordes. El inform
 
 ## Sketch de Arduino
 
-[Ver `meowcore.ino`](meowcore.ino). Versión de prueba de 30 segundos, anterior al sensor y al aviso sonoro.
+[meowcore.ino](meowcore.ino)
 
 <!-- Créditos del montaje: Montaje en equipo. El [dispensador de SalvaTronic12](https://github.com/SalvaTronic12/Dispensador-de-comida-automatica-) se consultó como referencia. -->
