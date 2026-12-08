@@ -65,7 +65,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 <h2 align="center"><img src="docs/profile-icons/line-folder.svg" width="20" height="20" alt=""> Proyectos</h2>
 
 <p align="center">
-  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz-degradado.gif" width="32%" alt="OLUS: destello sobre el logo del sitio"></a><a href="https://github.com/zonfriq/SNAKE"><img src="docs/proyectos/snake-loop-degradado.gif" width="32%" alt="SNAKE: serpiente animada sobre el tablero"></a><a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco-degradado.gif" width="32%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
+  <a href="https://github.com/zonfriq/OLUS"><img src="docs/proyectos/olus-luz-degradado.gif" width="32%" alt="OLUS: destello sobre el logo del sitio"></a><a href="https://github.com/zonfriq/JARVIS"><img src="docs/proyectos/jarvis-giro.gif" width="32%" alt="JARVIS: anillos giratorios en torno a una onda de dos aplausos"></a><a href="https://github.com/zonfriq/BRUCE"><img src="docs/proyectos/bruce-eco-degradado.gif" width="32%" alt="BRUCE: el robot y los pulsos de su sensor de distancia"></a>
 </p>
 
 ### Web y automatización
@@ -90,7 +90,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 ### Robótica y electrónica
 
-<img align="right" width="19%" src="docs/proyectos/sensor-hc-sr04.png" alt="">
+<img align="right" width="19%" src="docs/proyectos/hc-sr04-linea.svg" alt="">
 
 1. **[BRUCE](https://github.com/zonfriq/BRUCE#readme):** robot que detecta obstáculos.
 2. **[MEOWCORE](https://github.com/zonfriq/MEOWCORE#readme):** dispensador de alimento con reloj y servomotor.
