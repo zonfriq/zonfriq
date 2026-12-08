@@ -1,16 +1,22 @@
-![VENOSO: robot que se mueve por vibración](banner.webp)
+![VENOSO: Robot que se mueve por vibración](../../docs/portadas/arana.webp)
 
 # VENOSO
 
-Robot que se mueve por vibración.
+Una araña mecánica que se mueve con un motor pequeño y patas de alambre. No usa Arduino ni necesita cargar un programa.
 
-## Cómo funciona
+## Montaje
 
-Un peso descentrado hace vibrar el motor. Las patas de alambre convierten esa vibración en movimiento. El interruptor enciende el motor y los dos LED de los ojos.
+- **Motor de corriente continua y peso descentrado:** generan la vibración que llega a las patas.
+- **Chasis de cartón corrugado y patas de alambre:** sostienen el montaje. La forma y la flexibilidad de las patas influyen en cómo se mueve.
+- **Batería, interruptor y dos LED:** el interruptor controla el circuito y los LED forman los ojos.
 
-## Materiales
+## Cómo cambió el diseño
 
-El chasis es de cartón corrugado y el caparazón lleva una telaraña blanca. No usa microcontrolador.
+Se conservó el mecanismo del primer montaje y se añadieron el caparazón negro y la telaraña blanca. El acabado deja accesibles la batería y el interruptor, y no bloquea el giro del motor.
+
+## Qué se probó
+
+Se comprobó que los dos LED encendieran y que el peso girara sin tocar el caparazón ni los cables. En las pruebas cortas se observó cómo el recubrimiento y la posición de las patas cambiaban el equilibrio y el desplazamiento.
 
 ## Documentación
 

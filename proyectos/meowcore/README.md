@@ -1,16 +1,22 @@
-![MEOWCORE: Dispensador de alimento para mascotas](banner.webp)
+![MEOWCORE: Dispensador de alimento para mascotas](../../docs/portadas/meowcore.webp)
 
 # MEOWCORE
 
-Dispensador de alimento para mascotas.
+Un dispensador con carcasa inspirada en el horno de Minecraft. El alimento baja desde un depósito y sale cuando el mecanismo abre la compuerta.
 
-## Qué hicimos
+## Montaje
 
-Un dispensador con carcasa inspirada en el horno de Minecraft, reloj, pantalla OLED y un servomotor que abre la compuerta.
+- **Arduino Uno:** recibe la orden del pulsador y mueve el servomotor.
+- **Reloj DS3231 y pantalla OLED SH1106:** el reloj lleva la hora y la pantalla muestra el estado.
+- **Servo MG995, disco y varilla:** convierten el giro del motor en la apertura y el cierre de la aleta.
 
-## Cómo funciona
+## Cómo se usa
 
-La compuerta puede abrirse con el botón o al terminar un intervalo de prueba. Probamos el ciclo de apertura y cierre, pero el montaje no mide cuánto alimento cae.
+El pulsador permite servir manualmente. También se probó un ciclo automático de 30 segundos para revisar la apertura y el retorno de la compuerta. Ese intervalo era solo para las pruebas, no un horario de alimentación.
+
+## Qué se probó
+
+La aleta se ajustó para que volviera a su sitio sin rozar los bordes. El informe registra una revisión con sensor reflectivo y aviso sonoro. No se midió el peso de cada porción ni su variación entre ciclos.
 
 ## Documentación
 

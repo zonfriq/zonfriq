@@ -1,16 +1,23 @@
-![BRUCE: robot que detecta obstáculos](banner.webp)
+![BRUCE: Robot que detecta obstáculos](../../docs/portadas/bruce.webp)
 
 # BRUCE
 
-Robot que detecta obstáculos.
+Un prototipo de seis patas con forma de pollo de Minecraft. La idea era que pudiera medir lo que tiene enfrente y decidir hacia qué lado girar.
 
-## Qué hicimos
+## Montaje
 
-Un robot de seis patas con forma de pollo de Minecraft. Tiene dos motores de corriente continua y un sensor ultrasónico que gira para medir a ambos lados.
+- **Arduino Uno:** coordina el sensor y los motores.
+- **HC-SR04 y servo SG90:** el sensor mide distancias y el servo lo orienta a izquierda y derecha.
+- **L298N y dos motorreductores:** mueven las articulaciones de las patas.
+- **Chasis de cartón reforzado:** sostiene la electrónica. La versión final de la maqueta añadió ruedas de apoyo.
 
-## Cómo funciona
+## Cómo detecta un obstáculo
 
-Cuando detecta un obstáculo al frente, compara el espacio a la izquierda y a la derecha antes de intentar girar. Probamos los motores y el sensor; no se confirmó una marcha autónoma estable.
+El sensor mide al frente. Si encuentra algo cerca, el robot intenta retroceder, mide a ambos lados y elige el lado con más espacio.
+
+## Qué se probó
+
+Se revisaron el giro de los motores, las lecturas del sensor y el espacio libre para las patas. El mayor problema fue mecánico: las patas se movían, pero no daban una marcha autónoma estable. Las ruedas ayudaron a sostener la maqueta.
 
 ## Documentación
 

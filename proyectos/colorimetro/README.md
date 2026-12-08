@@ -1,16 +1,22 @@
-![COLORÍMETRO: Clasificador de color con TCS3200](banner.webp)
+![COLORÍMETRO: Lector de color con TCS3200 y pantalla LCD](../../docs/portadas/colorimetro.webp)
 
 # COLORÍMETRO
 
-Lector de color con TCS3200 y pantalla LCD.
+Un montaje en protoboard que lee muestras de color y muestra el resultado en una pantalla, sin tener que abrir el monitor serie.
 
-## Cómo funciona
+## Montaje
 
-El sensor mide por separado los canales rojo, verde y azul. La pantalla muestra los valores y el nombre del color que reconoce el montaje.
+- **Sensor TCS3200/TCS230:** toma una lectura por cada filtro de color.
+- **Arduino Uno:** mide los pulsos del sensor y convierte cada canal a una escala de 0 a 255.
+- **LCD 16×2 por I²C:** muestra los valores RGB en la primera línea y el nombre del color en la segunda.
+
+## Lectura y calibración
+
+Para comparar muestras, se mantiene la misma distancia y la misma iluminación. Las referencias claras y oscuras sirven para ajustar el rango de cada canal. Si la lectura queda fuera de los rangos, el montaje deja el color sin identificar.
 
 ## Qué se probó
 
-Se armó en protoboard con un Arduino Uno. La lectura depende de la luz, la distancia y la calibración de cada sensor.
+Se comprobó la lectura del sensor y la salida en el LCD. La luz ambiente, el brillo de la muestra y la distancia cambian el resultado; por eso los rangos de esta prueba no sirven como calibración universal.
 
 ## Documentación
 
