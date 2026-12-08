@@ -2,11 +2,11 @@
   <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png" alt="Manos en semitono frente a una ventana" width="100%">
 </p>
 
-<h1 align="center">Hola 👋, soy Zonfriq</h1>
+<h1 align="center">Hola <img src="docs/profile-icons/hello.svg" width="26" height="26" alt="">, soy Zonfriq</h1>
 
 <h3 align="center">Developer &amp; Designer</h3>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center"><img src="docs/profile-icons/about.svg" width="20" height="20" alt=""> About Me</h2>
 
 <img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
@@ -16,7 +16,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 
 <br clear="right">
 
-<h2 align="center">📁 Proyectos</h2>
+<h2 align="center"><img src="docs/profile-icons/folder.svg" width="20" height="20" alt=""> Proyectos</h2>
 
 - **[OLUS](https://github.com/zonfriq/OLUS):** un sitio web que hice para presentar nuestro emprendimiento de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
@@ -33,7 +33,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 3. **[Colorímetro](proyectos/colorimetro/README.md):** lector de color con TCS3200 y pantalla LCD.
 4. **[Venoso](proyectos/arana/README.md):** robot que se mueve por vibración.
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center"><img src="docs/profile-icons/connect.svg" width="20" height="20" alt=""> Connect</h2>
 
 <p align="center">
   <a href="https://github.com/zonfriq"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Github-Dark.svg" height="45" alt="GitHub"></a>
@@ -43,7 +43,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
   
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center"><img src="docs/profile-icons/code.svg" width="20" height="20" alt=""> Tech Stack</h2>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Python-Dark.svg" width="43" height="43" alt="Python">
@@ -65,13 +65,13 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="48" alt="Arduino">
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center"><img src="docs/profile-icons/stats.svg" width="20" height="20" alt=""> GitHub Stats</h2>
 
 <p align="center">
   <img src="docs/public-streak.svg" height="150" alt="Estadísticas de contribuciones de Zonfriq">
 </p>
 
-<h2 align="center">📈 Activity Graph</h2>
+<h2 align="center"><img src="docs/profile-icons/activity.svg" width="20" height="20" alt=""> Activity Graph</h2>
 
 <p align="center">
   <img src="docs/public-activity.svg" alt="Gráfico de contribuciones de Zonfriq">
