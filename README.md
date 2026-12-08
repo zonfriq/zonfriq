@@ -67,9 +67,19 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 
 <h2 align="center"><img src="docs/profile-icons/line-stats.svg" width="20" height="20" alt=""> GitHub Stats</h2>
 
+<img align="right" src="https://raw.githubusercontent.com/Andrew-Velox/Andrew-Velox/165a638f69c127e37de317c76b161d8cc41b74cb/.github/assets/kenkankei_cmp.png" width="270" alt="Ilustración de Kaneki de la referencia">
+
 <p align="center">
-  <img src="docs/zonfriq-stats-reference.svg" width="690" alt="Estadísticas de Zonfriq: 61 contribuciones, 3 estrellas y 4 repositorios públicos. Racha actual de 1 día y mejor racha de 2 días. Datos al 7 de diciembre de 2026.">
+  <img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/0.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/1.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/6.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/8.gif" width="77" alt=""><img src="https://raw.githubusercontent.com/journey-ad/Moe-Counter/0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme/booru-lewd/7.gif" width="77" alt="">
+  <br>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=zonfriq&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true" width="450" alt="Estadísticas de GitHub de Zonfriq">
+  <br>
+  <img src="https://streak-stats.demolab.com/?user=zonfriq&amp;theme=midnight-purple&amp;hide_border=true" width="450" alt="Rachas de contribuciones de Zonfriq">
 </p>
+
+<br clear="both">
+
+<p align="center"><sub>Diseño de referencia: <a href="https://github.com/Andrew-Velox/Andrew-Velox">Andrew-Velox</a> · Sprites de <a href="https://github.com/journey-ad/Moe-Counter">Moe-Counter</a></sub></p>
 
 <details>
 <summary><img src="docs/profile-icons/line-activity.svg" width="17" height="17" alt=""> Gráfico de actividad</summary>
