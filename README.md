@@ -2,11 +2,11 @@
   <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png" alt="Manos en semitono frente a una ventana" width="100%">
 </p>
 
-<h1 align="center">Hola <img src="docs/profile-icons/hello.svg" width="26" height="26" alt="">, soy Zonfriq</h1>
+<h1 align="center">Hola <img src="docs/profile-icons/line-hello.svg" width="26" height="26" alt="">, soy Zonfriq</h1>
 
 <h3 align="center">Developer &amp; Designer</h3>
 
-<h2 align="center"><img src="docs/profile-icons/about.svg" width="20" height="20" alt=""> About Me</h2>
+<h2 align="center"><img src="docs/profile-icons/line-about.svg" width="20" height="20" alt=""> About Me</h2>
 
 <img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="280" alt="Astronauta en blanco y negro">
 
@@ -16,7 +16,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 
 <br clear="right">
 
-<h2 align="center"><img src="docs/profile-icons/folder.svg" width="20" height="20" alt=""> Proyectos</h2>
+<h2 align="center"><img src="docs/profile-icons/line-folder.svg" width="20" height="20" alt=""> Proyectos</h2>
 
 - **[OLUS](https://github.com/zonfriq/OLUS):** un sitio web que hice para presentar nuestro emprendimiento de software y robótica. [Ver](https://olus-software-robotics-olus1.vercel.app/)
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
@@ -33,7 +33,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
 3. **[Colorímetro](proyectos/colorimetro/README.md):** lector de color con TCS3200 y pantalla LCD.
 4. **[Venoso](proyectos/arana/README.md):** robot que se mueve por vibración.
 
-<h2 align="center"><img src="docs/profile-icons/connect.svg" width="20" height="20" alt=""> Connect</h2>
+<h2 align="center"><img src="docs/profile-icons/line-connect.svg" width="20" height="20" alt=""> Connect</h2>
 
 <p align="center">
   <a href="https://github.com/zonfriq"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Github-Dark.svg" height="45" alt="GitHub"></a>
@@ -43,7 +43,7 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
   
 </p>
 
-<h2 align="center"><img src="docs/profile-icons/code.svg" width="20" height="20" alt=""> Tech Stack</h2>
+<h2 align="center"><img src="docs/profile-icons/line-code.svg" width="20" height="20" alt=""> Tech Stack</h2>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Python-Dark.svg" width="43" height="43" alt="Python">
@@ -65,18 +65,24 @@ También me gusta la electrónica. Simulo circuitos en Tinkercad y los armo en p
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="48" alt="Arduino">
 </p>
 
-<h2 align="center"><img src="docs/profile-icons/stats.svg" width="20" height="20" alt=""> GitHub Stats</h2>
+<h2 align="center"><img src="docs/profile-icons/line-stats.svg" width="20" height="20" alt=""> GitHub Stats</h2>
 
 <p align="center">
-  <img src="docs/public-streak.svg" height="150" alt="Estadísticas de contribuciones de Zonfriq">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/zonfriq-stats-mobile.svg">
+    <img src="docs/zonfriq-stats.svg" width="850" alt="Zonfriq: 60 contribuciones en 2026, 4 repositorios públicos, 3 estrellas, racha de 1 día y máxima de 2 días. Datos al 7 de diciembre de 2026.">
+  </picture>
 </p>
 
-<h2 align="center"><img src="docs/profile-icons/activity.svg" width="20" height="20" alt=""> Activity Graph</h2>
+<details>
+<summary><img src="docs/profile-icons/line-activity.svg" width="17" height="17" alt=""> Gráfico de actividad</summary>
 
 <p align="center">
-  <img src="docs/public-activity.svg" alt="Gráfico de contribuciones de Zonfriq">
+  <img src="docs/public-activity.svg" alt="Contribuciones por semana">
 </p>
 
-<p align="center"><sub>Datos públicos al 7 dic 2026 · <a href="https://github.com/zonfriq#js-contribution-activity-description">Actividad en vivo</a></sub></p>
+</details>
+
+<p align="center"><sub><a href="https://github.com/zonfriq#js-contribution-activity-description">Actividad en GitHub</a></sub></p>
 
 <p align="center"><sub><a href="https://github.com/midnightshady/midnightshady">Ilustraciones: perfil de midnightshady</a></sub></p>
