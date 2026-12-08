@@ -12,7 +12,7 @@ Un montaje en protoboard que lee muestras de color y muestra el resultado en una
 
 ## Lectura y calibración
 
-Para comparar muestras, se mantiene la misma distancia y la misma iluminación. Las referencias claras y oscuras sirven para ajustar el rango de cada canal. Si la lectura queda fuera de los rangos, el montaje deja el color sin identificar.
+Para comparar muestras, se mantiene la misma distancia y la misma iluminación. Las referencias claras y oscuras sirven para ajustar el rango de cada canal. Si la lectura no coincide con ninguna regla de clasificación, la pantalla muestra **NO IDENTIFICADO**.
 
 ## Qué se probó
 

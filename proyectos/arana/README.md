@@ -16,7 +16,7 @@ Se conservó el mecanismo del primer montaje y se añadieron el caparazón negro
 
 ## Qué se probó
 
-Se comprobó que los dos LED encendieran y que el peso girara sin tocar el caparazón ni los cables. En las pruebas cortas se observó cómo el recubrimiento y la posición de las patas cambiaban el equilibrio y el desplazamiento.
+Se comprobó que los dos LED encendieran y que el peso girara sin tocar el caparazón ni los cables. También se comprobó que el recubrimiento no estorbara al mecanismo. La posición de las patas y el equilibrio del chasis influyen en cómo se desplaza.
 
 ## Documentación
 

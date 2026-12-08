@@ -2,22 +2,22 @@
 
 # BRUCE
 
-Un prototipo de seis patas con forma de pollo de Minecraft. La idea era que pudiera medir lo que tiene enfrente y decidir hacia qué lado girar.
+Un robot con forma de pollo de Minecraft, montado sobre **tres ruedas y dos patas**. Lo diseñamos para detectar obstáculos y elegir hacia dónde girar.
 
 ## Montaje
 
 - **Arduino Uno:** coordina el sensor y los motores.
 - **HC-SR04 y servo SG90:** el sensor mide distancias y el servo lo orienta a izquierda y derecha.
-- **L298N y dos motorreductores:** mueven las articulaciones de las patas.
-- **Chasis de cartón reforzado:** sostiene la electrónica. La versión final de la maqueta añadió ruedas de apoyo.
+- **L298N y dos motorreductores:** accionan las dos patas articuladas de la maqueta.
+- **Chasis de cartón reforzado:** sostiene la electrónica. En la versión final, tres ruedas dan apoyo a la estructura.
 
 ## Cómo detecta un obstáculo
 
-El sensor mide al frente. Si encuentra algo cerca, el robot intenta retroceder, mide a ambos lados y elige el lado con más espacio.
+En la secuencia de prueba, el sensor mide distancia al frente. Si detecta un obstáculo, el control intenta retroceder y compara las distancias de ambos lados antes de ordenar un giro.
 
 ## Qué se probó
 
-Se revisaron el giro de los motores, las lecturas del sensor y el espacio libre para las patas. El mayor problema fue mecánico: las patas se movían, pero no daban una marcha autónoma estable. Las ruedas ayudaron a sostener la maqueta.
+En banco se revisaron las lecturas del sensor, el giro de los motores y el recorrido de las dos patas. Las tres ruedas daban apoyo, pero no se validó que el montaje completo pudiera moverse y esquivar obstáculos por sí solo.
 
 ## Documentación
 

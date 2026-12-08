@@ -12,7 +12,7 @@ Un dispensador con carcasa inspirada en el horno de Minecraft. El alimento baja 
 
 ## Cómo se usa
 
-El pulsador permite servir manualmente. También se probó un ciclo automático de 30 segundos para revisar la apertura y el retorno de la compuerta. Ese intervalo era solo para las pruebas, no un horario de alimentación.
+El pulsador estaba programado para iniciar el ciclo manual. En la versión de banco, el reloj mostraba la hora y un temporizador de 30 segundos activaba la compuerta. Ese intervalo era solo de prueba, no un horario de alimentación.
 
 ## Qué se probó
 
