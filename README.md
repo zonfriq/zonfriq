@@ -71,7 +71,7 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 <img align="right" width="19%" src="docs/proyectos/device-laptop.svg" alt="">
 
 - **[JARVIS](https://github.com/zonfriq/JARVIS):** una herramienta para Windows que abre y acomoda mis apps con dos aplausos.
-- **[GEA](https://github.com/zonfriq/GEA):** un panel de gestión académica que desarrollé con WordPress. [Ver](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)
+- **[GEA](https://github.com/zonfriq/GEA):** un panel de gestión académica que desarrollé con WordPress.
 
 <br clear="right">
 
