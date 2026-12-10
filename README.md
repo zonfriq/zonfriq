@@ -89,10 +89,10 @@ He trabajado con bases de datos relacionales y no relaciones con SQL. También m
 
 <img align="right" width="19%" src="docs/proyectos/hc-sr04-linea.svg" alt="">
 
-1. **[BRUCE](https://github.com/zonfriq/BRUCE#readme):** robot que detecta obstáculos.
-2. **[MEOWCORE](https://github.com/zonfriq/MEOWCORE#readme):** dispensador de alimento con reloj y servomotor.
-3. **[COLORÍMETRO](https://github.com/zonfriq/COLORIMETRO#readme):** lector de color con TCS3200 y pantalla LCD.
-4. **[VENOSO](https://github.com/zonfriq/VENOSO#readme):** robot que se mueve por vibración.
+- **[BRUCE](https://github.com/zonfriq/BRUCE#readme):** robot que detecta obstáculos.
+- **[MEOWCORE](https://github.com/zonfriq/MEOWCORE#readme):** dispensador de alimento con reloj y servomotor.
+- **[COLORÍMETRO](https://github.com/zonfriq/COLORIMETRO#readme):** lector de color con TCS3200 y pantalla LCD.
+- **[VENOSO](https://github.com/zonfriq/VENOSO#readme):** robot que se mueve por vibración.
 
 <br clear="right">
 
